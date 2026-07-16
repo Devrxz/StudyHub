@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub</title>
+</head>
+
+<!-- favicon -->
+<!-- css -->
+<!-- config -->
+
+<body>
+
+    <h1>Tipos Primitivos</h1>
+
+    <h2>byte</h2>
+    <p>8 bits = -128 a 127</p>
+
+    <h2>short</h2>
+    <p>16 bits = -32.768 a 32.767</p>
+
+    <h2>int</h2>
+    <p>32 bits = -2.147.483.648 a 2.147.483.647</p>
+
+    <h2>long</h2>
+    <p>64 bits = -9.223.372.036.854.775.808 a 9.223.372.036.854.775.807</p>
+
+    <h2>float</h2>
+    <p>32 bits: precisão simples (6–7 dígitos decimais)</p>
+
+    <h2>double</h2>
+    <p>64 bits: precisão dupla (15 dígitos decimais)</p>
+
+    <h2>String</h2>
+    <p>Representação de palavras e frases.</p>
+
+    <h2>char</h2>
+    <p>Representação de um único caractere.</p>
+
+    <pre><code>char meuChar = 'a';</code></pre>
+
+    <pre><code>String nome = "Gabriel";</code></pre>
+
+    <h2>boolean</h2>
+    <p>Possui apenas dois valores: <code>true</code> ou <code>false</code>.</p>
+
+    <h1>Operadores</h1>
+
+    <!-- Aqui você pode adicionar depois:
+    +, -, *, /, %, ==, !=, >, <, >=, <=, &&, ||, !
+    -->
+
+    <h1>Estruturas Condicionais</h1>
+
+    <h2>if / else</h2>
+
+    <pre><code>
+if (condição) {
+    System.out.println("condição verdadeira");
+} else {
+    System.out.println("condição falsa");
+}
+    </code></pre>
+
+    <h1>Vetores (Arrays)</h1>
+
+<h2>O que é um Array?</h2>
+
+<p>
+    Um array é uma coleção de elementos do mesmo tipo armazenados em sequência.
+    Ele é definido pelo tipo da variável seguido de <code>[]</code>.
+</p>
+
+<h2>Sintaxe</h2>
+
+<pre><code>
+tipo[] nomeDaVariavel = {elemento1, elemento2, elemento3};
+</code></pre>
+
+<h2>Exemplos</h2>
+
+<pre><code>
+int[] numeros = {1, 2, 3, 4, 5};
+
+double[] notas = {7.5, 8.0, 9.2};
+
+String[] nomes = {"Gabriel", "João", "Maria"};
+
+char[] letras = {'A', 'B', 'C'};
+
+boolean[] respostas = {true, false, true};
+</code></pre>
+
+<h2>Índices</h2>
+
+<p>
+    Cada elemento possui uma posição chamada <strong>índice</strong>.
+    O primeiro elemento sempre começa no índice <code>0</code>.
+</p>
+
+<pre><code>
+int[] numeros = {1, 2, 3, 4, 5};
+
+// Índices
+//          0  1  2  3  4
+
+System.out.println(numeros[0]); // 1
+
+System.out.println(numeros[2]); // 3
+</code></pre>
+
+    <pre><code>
+int[] colecaoDeInteiros = {1, 2, 3, 4, 5};
+    </code></pre>
+
+    <h2>Índices</h2>
+
+    <p>
+        É a posição de um elemento em uma coleção.
+        Por exemplo, o primeiro elemento de um array está no índice 0,
+        ou seja, o número 1 neste caso é o elemento na posição 0.
+    </p>
+
+    <h1>ArrayList</h1>
+
+<h2>O que é?</h2>
+
+<p>
+    O ArrayList é uma estrutura semelhante ao array, porém com tamanho
+    dinâmico. Diferente dos arrays, ele pode aumentar ou diminuir de
+    tamanho conforme elementos são adicionados ou removidos.
+</p>
+
+<h2>Quando usar?</h2>
+
+<p>
+    Utilize um array quando você já sabe a quantidade de elementos que
+    serão armazenados e esse tamanho não irá mudar.
+</p>
+
+<p>
+    Utilize um ArrayList quando a quantidade de elementos pode variar ao
+    longo da execução do programa.
+</p>
+
+<h2>Array</h2>
+
+<pre><code>
+int[] numeros = new int[5];
+</code></pre>
+
+<p>
+    O array acima possui exatamente cinco posições e esse tamanho não pode
+    ser alterado.
+</p>
+
+<h2>ArrayList</h2>
+
+<pre><code>
+ArrayList&lt;Integer&gt; numeros = new ArrayList&lt;&gt;();
+
+numeros.add(10);
+numeros.add(20);
+numeros.add(30);
+</code></pre>
+
+<p>
+    Os elementos podem ser adicionados conforme necessário utilizando o
+    método <code>add()</code>.
+</p>
+
+<h2>Observações</h2>
+
+<p>
+    • Array possui tamanho fixo.<br>
+    • ArrayList possui tamanho dinâmico.<br>
+    • Ambos armazenam coleções de elementos.<br>
+    • O ArrayList é indicado quando a quantidade de dados pode variar.
+</p>
+</body>
+</html>
