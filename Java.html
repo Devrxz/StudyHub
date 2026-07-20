@@ -182,7 +182,310 @@ numeros.add(30);
 <p>
     Loops são estruturas de repetição que permitem executar um bloco de código várias vezes.
     precisando
-</p> 
+</p>
+
+<h2>O que é o for?</h2>
+
+<p>
+    O <code>for</code> é uma estrutura de repetição utilizada quando queremos
+    repetir uma ou mais ações.
+</p>
+
+<p>
+    O loop não serve apenas para mostrar ou listar informações.
+    Dentro dele podemos executar qualquer ação, como calcular valores,
+    percorrer um array, verificar condições ou modificar dados.
+</p>
+
+<h2>Estrutura do for</h2>
+
+<pre><code>
+for (inicialização; condição; alteração) {
+    // Ações que serão repetidas
+}
+</code></pre>
+
+<p>
+    A estrutura do <code>for</code> possui três partes:
+</p>
+
+<p>
+    • Inicialização: define onde o loop começa.<br>
+    • Condição: define enquanto o loop continuará funcionando.<br>
+    • Alteração: define como o valor será modificado depois de cada repetição.
+</p>
+
+<h2>Exemplo</h2>
+
+<pre><code>
+for (int i = 0; i &lt; 5; i++) {
+    System.out.println(i);
+}
+</code></pre>
+
+<h2>Significado de cada parte</h2>
+
+<p>
+    <code>for</code> significa que um bloco de código será repetido.
+</p>
+
+<p>
+    <code>int i = 0</code> cria uma variável inteira chamada
+    <code>i</code> e começa com o valor zero.
+</p>
+
+<p>
+    O <code>i</code> normalmente é utilizado como contador ou como índice
+    para acessar posições de um array.
+</p>
+
+<p>
+    O símbolo <code>=</code> significa atribuição. Portanto,
+    <code>i = 0</code> significa que a variável <code>i</code> recebe o valor zero.
+</p>
+
+<p>
+    <code>i &lt; 5</code> é a condição do loop. O loop continuará enquanto
+    o valor de <code>i</code> for menor que cinco.
+</p>
+
+<p>
+    O símbolo <code>&lt;</code> significa menor que.
+</p>
+
+<p>
+    <code>i++</code> adiciona um ao valor de <code>i</code> depois de cada repetição.
+</p>
+
+<pre><code>
+i++;
+</code></pre>
+
+<p>
+    O código acima possui o mesmo significado de:
+</p>
+
+<pre><code>
+i = i + 1;
+</code></pre>
+
+<h2>Funcionamento do for</h2>
+
+<p>
+    No começo, <code>i</code> possui o valor zero.
+    Depois, o Java verifica se zero é menor que cinco.
+</p>
+
+<p>
+    Se a condição for verdadeira, o bloco de código é executado.
+    Depois disso, o <code>i++</code> adiciona um ao valor de <code>i</code>.
+</p>
+
+<p>
+    O processo continua até que a condição se torne falsa.
+</p>
+
+<pre><code>
+i = 0
+i = 1
+i = 2
+i = 3
+i = 4
+</code></pre>
+
+<p>
+    Quando o valor de <code>i</code> chega a cinco, a condição
+    <code>i &lt; 5</code> se torna falsa e o loop termina.
+</p>
+
+<h2>For com Array</h2>
+
+<pre><code>
+int[] numeros = {10, 20, 30, 40, 50};
+
+for (int i = 0; i &lt; numeros.length; i++) {
+    System.out.println(numeros[i]);
+}
+</code></pre>
+
+<p>
+    Nesse exemplo, o <code>i</code> representa o índice do array.
+</p>
+
+<p>
+    Na primeira repetição, <code>i</code> vale zero e o código acessa
+    <code>numeros[0]</code>.
+</p>
+
+<p>
+    Na segunda repetição, <code>i</code> vale um e o código acessa
+    <code>numeros[1]</code>.
+</p>
+
+<p>
+    Esse processo continua até que todos os elementos do array sejam acessados.
+</p>
+
+<h2>O que significa length?</h2>
+
+<p>
+    <code>length</code> significa a quantidade de elementos que um array possui.
+</p>
+
+<pre><code>
+int[] numeros = {10, 20, 30, 40, 50};
+
+System.out.println(numeros.length);
+</code></pre>
+
+<p>
+    O resultado será cinco, pois o array possui cinco elementos.
+</p>
+
+<p>
+    O <code>length</code> não define o tamanho do array.
+    Ele apenas informa qual é o tamanho atual do array.
+</p>
+
+<p>
+    Utilizar <code>numeros.length</code> permite que o loop funcione mesmo
+    se a quantidade de elementos do array for alterada.
+</p>
+
+<pre><code>
+for (int i = 0; i &lt; numeros.length; i++) {
+    System.out.println(numeros[i]);
+}
+</code></pre>
+
+<p>
+    A linha acima pode ser lida da seguinte maneira:
+</p>
+
+<p>
+    Comece no índice zero, continue enquanto ainda existirem posições
+    no array e avance uma posição depois de cada repetição.
+</p>
+
+<h2>A condição do for</h2>
+
+<p>
+    A condição do <code>for</code> não é um <code>if</code>, mas funciona
+    como uma pergunta que é verificada antes de cada repetição.
+</p>
+
+<pre><code>
+i &lt; numeros.length
+</code></pre>
+
+<p>
+    Enquanto essa condição for verdadeira, o loop continuará funcionando.
+    Quando ela se tornar falsa, o loop será encerrado.
+</p>
+
+<h2>Outras formas de alterar o contador</h2>
+
+<pre><code>
+i++;
+</code></pre>
+
+<p>
+    <code>++</code> significa adicionar um.
+</p>
+
+<pre><code>
+i--;
+</code></pre>
+
+<p>
+    <code>--</code> significa subtrair um.
+</p>
+
+<pre><code>
+i += 2;
+</code></pre>
+
+<p>
+    <code>+= 2</code> significa somar dois ao valor atual.
+</p>
+
+<pre><code>
+i -= 10;
+</code></pre>
+
+<p>
+    <code>-= 10</code> significa subtrair dez do valor atual.
+</p>
+
+<h2>Exemplo sem Array</h2>
+
+<pre><code>
+for (int saldo = 100; saldo &gt; 0; saldo -= 10) {
+    System.out.println(saldo);
+}
+</code></pre>
+
+<p>
+    Nesse exemplo, <code>saldo</code> não representa uma posição de array.
+    Ele representa o próprio valor do saldo.
+</p>
+
+<p>
+    <code>int saldo = 100</code> significa que o saldo começa em cem.
+</p>
+
+<p>
+    <code>saldo &gt; 0</code> significa que o loop continuará enquanto o saldo
+    for maior que zero.
+</p>
+
+<p>
+    <code>saldo -= 10</code> significa que dez será subtraído do saldo
+    depois de cada repetição.
+</p>
+
+<pre><code>
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+</code></pre>
+
+<h2>Resumo do for</h2>
+
+<p>
+    Para criar um <code>for</code>, é necessário responder três perguntas:
+</p>
+
+<p>
+    • Onde começa?<br>
+    • Enquanto qual condição será repetido?<br>
+    • Quanto o valor será alterado em cada repetição?
+</p>
+
+<p>
+    Tudo que estiver dentro das chaves do <code>for</code> será executado
+    novamente em cada repetição.
+</p>
+
+<pre><code>
+for (int i = 0; i &lt; numeros.length; i++) {
+    verificarNumero();
+    mostrarNumero();
+    modificarNumero();
+}
+</code></pre>
+
+<p>
+    Portanto, o loop pode possuir várias ações dentro dele e não somente
+    uma impressão utilizando <code>System.out.println()</code>.
+</p>
 
 </body>
 </html>
